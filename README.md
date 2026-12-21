@@ -41,3 +41,5 @@ Users can generate additional prompts through an interactive command-line interf
 - Python 3
 - Python Standard Library (`random`)
 - Command-Line Interface
+
+Created December 2023
